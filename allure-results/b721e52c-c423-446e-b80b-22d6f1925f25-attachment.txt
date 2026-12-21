@@ -1,0 +1,7 @@
+21/12/2026, 4:11:55 pm - Execution started
+21/12/2026, 4:11:56 pm - launching the URL
+Printing crendentials Used standard_user  : secret_sauce
+Login success
+Swag Labs
+printing header:  Dynamic Catalog - Slider
+test ended
