@@ -1,5 +1,5 @@
 import {test} from '@playwright/test'
-import { LoginPage } from '../pages/loginpage';
+import { LoginPage } from '../pages/loginPage';
 import { InventoryPage } from '../pages/inventoryPage';
 import { DynamicCatalogPage } from '../pages/dynamicCatalogPage';
 
