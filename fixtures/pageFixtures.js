@@ -1,6 +1,6 @@
 import {test as base} from '@playwright/test';
 
-import { LoginPage } from '../pages/loginpage';
+import { LoginPage } from '../pages/loginPage';
 
 
 export const test = base.extend({
